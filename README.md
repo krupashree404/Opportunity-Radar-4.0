@@ -1,4 +1,9 @@
 # Opportunity Radar 🧭
+## 🚀 Live Demo
+
+[Click here to open Opportunity Radar 4.0]
+(https://opportunity-radar-40-lcpmshz7jxzxlcwcfic6jk.streamlit.app/)
+Student Opportunity & Career Platform built using Python and Streamlit.
 
 ## About the Project
 Opportunity Radar is a platform designed to help students discover opportunities such as internships, scholarships, hackathons, courses and competitions.
